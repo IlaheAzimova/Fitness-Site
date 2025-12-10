@@ -1,0 +1,443 @@
+:root {
+    --green: #a1c927;
+    --red: #fd634d;
+}
+
+header {
+    position: relative;
+    height: 100vh;
+    background: url('header.jpg')55% 50% /cover;
+    text-align: center;
+}
+
+.logo {
+    padding: 10px;
+}
+
+.title {
+    position: absolute;
+    width: 100%;
+    bottom: 16vh;
+
+}
+
+menu li {
+    height: 39px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: "Avenir Next Rounded Std";
+    text-align: center;
+}
+
+
+
+.title h1 {
+    font-size: 2em;
+    text-transform: uppercase;
+    color: #fff;
+    font-family: "Myriad Pro";
+}
+
+.title h5 {
+    font-size: 1em;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #fff;
+    font-family: "Myriad Pro";
+
+}
+
+h1 span {
+    color: var(--green);
+}
+
+h5 span {
+    color: var(--red);
+}
+
+.bg-green {
+    background: var(--green);
+}
+
+.bg-red {
+    background: var(--red);
+}
+
+.bg-white {
+    background: #fff;
+}
+
+.container .col1 {
+    padding: 20px;
+}
+
+.col1 h2 {
+    font-size: 24px;
+    line-height: 54px;
+    font-weight: 400;
+    font-family: "Open Sans";
+}
+
+.col1 h6 {
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.col1 a {
+    font-size: 14px;
+}
+
+.col1 a:hover {
+    color: teal;
+}
+
+.col1 .icon {
+    font-size: 40px;
+    color: white;
+
+}
+
+.txt-green {
+    color: var(--green);
+}
+
+.txt-red {
+    color: var(--red);
+}
+
+.txt-white {
+    color: #fff;
+    padding-bottom: 60px;
+}
+
+.col33 {
+    text-align: center;
+}
+
+.padding {
+    padding: 50px 0;
+}
+
+.col33 h6,
+.col66 h6 {
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 100;
+    font-family: "Montserrat";
+
+}
+
+.col33 h2,
+.col66 h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    font-weight: 300;
+    font-family: "Open Sans";
+}
+
+.col33,
+.col66 {
+    font-size: 14px;
+    line-height: 26px;
+    color: #656e74;
+    font-weight: 400;
+    font-family: "Open Sans";
+}
+
+.fitnessfirst {
+    background: url('img1.jpg') center/cover;
+}
+
+.yourbody {
+    background: url('img2.jpg') center/cover;
+}
+
+.vh50 {
+    height: 50vh;
+}
+
+.lifestyle {
+    background: url('img3.jpg') center/cover;
+    margin-top: 0;
+}
+
+.summeroffun {
+    background: url('img4.jpg') center/cover;
+}
+
+.grape {
+    background: url('grape.jpg') center/cover;
+
+}
+
+.mango {
+    background: url('mango.jpg') center/cover;
+}
+
+.txt-left {
+    text-align: left;
+    padding: 40px;
+}
+
+.txt-left p {
+    padding-top: 40px;
+}
+
+.sum h2 {
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 300;
+    font-family: "Open Sans";
+}
+
+.sum p {
+    font-size: 13px;
+    line-height: 21px;
+    font-weight: 400;
+    font-family: "Open Sans";
+}
+
+.end-img {
+    position: relative;
+    height: 80vh;
+    background: url('end.jpg') 50% center/cover;
+    text-align: center;
+    padding: 237px 0;
+}
+
+.end-img h2 {
+    font-size: 45px;
+    letter-spacing: 0px;
+    line-height: 40px;
+    font-weight: 400;
+    font-family: "Open Sans";
+}
+
+.end-img p {
+    font-size: 16px;
+    line-height: 23px;
+    font-weight: 400;
+    padding-top: 30px;
+}
+
+.end-img img {
+    width: 100%;
+    position: relative;
+    bottom: 0;
+    padding-top: 24vh;
+}
+
+footer {
+    background: #0c1119;
+}
+
+.container-footer {
+    padding: 60px 10px;
+}
+
+.col2 h3 {
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Open Sans";
+    padding-top: 40px;
+}
+
+.col2 p {
+    font-size: 14px;
+    line-height: 24px;
+    color: #8297a7;
+    font-weight: 400;
+    font-family: "Open Sans";
+}
+
+.icons {
+
+    color: white;
+}
+
+.fb,
+.tw,
+.yt,
+.ln {
+    width: 40px;
+    height: 40px;
+    border-radius: 25px;
+    padding: 10px 10px;
+    cursor: pointer;
+}
+
+
+.fb {
+    background: #2e3092;
+}
+
+.fb:hover {
+    background: #16198f;
+}
+
+.tw {
+    background: #00adef;
+}
+
+.tw:hover {
+    background: aqua;
+}
+
+.yt {
+    background: #ed3123;
+}
+
+.yt:hover {
+    background: rgb(121, 11, 11);
+}
+
+.ln {
+    background: #16198f;
+}
+
+.ln:hover {
+    background: #011b45;
+}
+
+.form {
+    padding: 20px 0;
+
+}
+
+input {
+    height: 49px;
+    border-radius: 2px;
+    background-color: #fff;
+    border: none;
+    padding: 15px;
+    color: #83969f;
+    margin: 5px 10px;
+
+
+}
+
+.input1 {
+    width: 201px;
+}
+
+.input2 {
+    width: 340px;
+}
+
+button {
+    width: 182px;
+    height: 49px;
+    border-radius: 3px;
+    background-color: #a2ca28;
+    border: none;
+    color: white;
+    margin: 5px 10px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    background: green;
+}
+
+@media only screen and (min-width: 768px) {
+    header {
+        text-align: initial;
+
+    }
+
+    menu {
+        float: right;
+
+    }
+
+    menu li {
+        display: inline-block;
+        padding: 0 1.85vw;
+        padding-top: 30px;
+    }
+
+    .logo {
+        text-align: left;
+    }
+
+
+
+    .title {
+        width: initial;
+        left: 115px;
+    }
+
+    .title h5 {
+        float: right;
+    }
+
+    .container {
+        max-width: 1180px;
+        margin: auto;
+    }
+
+    .display {
+        display: flex;
+        padding: 100px 0;
+    }
+
+
+    .col1 {
+        width: 25%;
+    }
+
+    .col33 {
+        width: 33.33%;
+    }
+
+    .col66 {
+        width: 66.66%;
+    }
+
+    .fleft {
+        float: left;
+    }
+
+    .fitnessfirst,
+    .summeroffun {
+        display: flex;
+    }
+
+    .fright {
+        float: right;
+    }
+
+    .bg-red .row {
+        display: flex;
+        align-items: center;
+    }
+
+    .container-footer {
+        display: flex;
+        padding: 0 100px;
+    }
+
+
+    .col2 {
+        padding: 0 70px;
+        width: 33.33%;
+
+    }
+
+    .form {
+        text-align: right;
+        padding-right: 20px;
+    }
+
+    input,
+    button {
+        margin: 0;
+    }
+
+
+
+}

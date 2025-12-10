@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "Avenir Next Rounded Std";
+    src: url('AvenirNextRoundedStd-Demi.woff');
+}
+
+@font-face {
+    font-family: "Myriad Pro";
+    src: url('Myriad\ Pro\ Regular.ttf');
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nova+Mono&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
